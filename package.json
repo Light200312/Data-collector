@@ -1,0 +1,10 @@
+{
+  "name": "imu-studio",
+  "private": true,
+  "scripts": {
+    "frontend": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "backend": "npm --prefix backend run dev",
+    "backend:start": "npm --prefix backend start"
+  }
+}
